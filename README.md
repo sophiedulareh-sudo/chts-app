@@ -6,7 +6,7 @@
 
 <h1>CHTS · Zero-Phone E2EE Messenger × Zero-Custody Escrow × Self-Custody TRON</h1>
 
-<p><strong>零手机号端对端加密通讯 · 不碰资金条款快照担保 · 个人自托管波场主网钱包 · 500 万级超级加密大群</strong></p>
+<p><strong>零手机号端对端加密通讯 · 零资金池条款快照担保 · 自托管波场钱包 · 500 万级加密大群</strong></p>
 
 <p>
   <a href="https://tog889.com"><img src="https://img.shields.io/badge/Official_Website-tog889.com-CFA155?style=for-the-badge" alt="Official Website" /></a>
